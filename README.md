@@ -4,6 +4,19 @@ A machine learning project that predicts house prices in Karachi based on locati
 
 **Live Demo:** [https://karachi-housepriceprediction.streamlit.app/]
 
+![App Screenshot](images/prediction.png)
+
+## Exploratory Data Analysis
+
+![Area vs Price](images/area_vs_price.png)
+Bade ghar ki price zyada hoti hai, size sabse strong factor hai.
+
+![Correlation](images/correlation.png)
+Price aur AreaSqYards ka correlation 0.81 hai.
+
+![Price Distribution](images/price_distribution.png)
+Zyada tar ghar sasste hain, data right-skewed hai.
+
 ## Dataset
 - Source: Kaggle (Karachi House Prices 2023), `Cleaned_Data.csv`
 - Rows: 16,849
@@ -38,7 +51,7 @@ Python, pandas, scikit-learn, matplotlib, joblib, Streamlit
 ├── house_model.pkl      # Trained Random Forest model
 ├── columns.pkl          # List of model input columns
 ├── requirements.txt     # Dependencies
-├── notebook.ipynb       # Cleaning, EDA, and model training
+├── Project_Karaci_houses_pred.ipynb       # Cleaning, EDA, and model training
 └── README.md
 ```
 
